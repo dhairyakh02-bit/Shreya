@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shreya Agrawal — Founder, community builder and creative organiser.">
+<title>Shreya Agrawal — Personal Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f6f2;--paper:#fffefa;--ink:#20231f;--muted:#777a72;--line:#e7e5dd;--accent:#bd684b;--accent2:#e8c4a9;--dark:#243c3d;--shadow:0 18px 55px rgba(35,45,38,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-1px;font-size:20px}.brand span{color:var(--accent)}.navlinks{display:flex;gap:29px;align-items:center;font-size:13px;color:#5f625b}.navlinks a:hover{color:var(--accent)}.nav-cta{border:1px solid var(--ink);padding:11px 17px;border-radius:30px;color:var(--ink)!important}
+.hero{padding:92px 0 78px;display:grid;grid-template-columns:1.3fr .7fr;gap:70px;align-items:center}.eyebrow{font-size:11px;letter-spacing:2.2px;text-transform:uppercase;color:var(--accent);font-weight:700;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";height:1px;width:30px;background:var(--accent)}h1{font:800 clamp(48px,7vw,82px)/1.02 Manrope,sans-serif;letter-spacing:-5px;margin:22px 0 20px}h1 em{font-style:normal;color:var(--accent)}.hero-copy{max-width:610px;font-size:17px;line-height:1.8;color:#65685f}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 20px;border-radius:5px;font-size:13px;font-weight:700;transition:.25s;border:1px solid var(--ink)}.btn.primary{background:var(--dark);border-color:var(--dark);color:white}.btn.secondary{background:transparent}.btn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.hero-card{background:var(--dark);color:#fff;border-radius:8px;padding:30px;min-height:340px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.hero-card:after{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(255,255,255,.18);border-radius:50%;right:-70px;top:-70px;box-shadow:0 0 0 28px rgba(255,255,255,.035),0 0 0 58px rgba(255,255,255,.025)}.monogram{font:800 90px/.9 Manrope,sans-serif;letter-spacing:-9px;color:#e6c6aa;position:relative;z-index:1}.card-bottom{position:relative;z-index:1}.card-bottom small{color:#c3cfca;letter-spacing:1.7px;text-transform:uppercase;font-size:10px}.card-bottom h3{font:700 23px Manrope;margin:9px 0}.card-bottom p{font-size:13px;color:#d2dad5;line-height:1.6;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:25px 0}.stat{padding:0 28px;border-right:1px solid var(--line)}.stat:first-child{padding-left:0}.stat:last-child{border:0}.stat strong{font:800 30px Manrope;letter-spacing:-1.5px}.stat span{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+section{padding:95px 0}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--accent);font-weight:700}.section-head h2{font:800 clamp(32px,4vw,48px) Manrope;letter-spacing:-2px;margin:10px 0 0}.section-note{max-width:310px;color:var(--muted);font-size:13px;line-height:1.7}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}.about-quote{background:#eee9df;padding:35px;border-radius:6px;font:600 24px/1.5 Manrope;letter-spacing:-.7px}.about-quote span{color:var(--accent)}.about-text{font-size:15px;line-height:1.9;color:#65685f}.pill-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:23px}.pill{font-size:11px;padding:8px 12px;border:1px solid var(--line);border-radius:30px;background:var(--paper)}
+.experience{background:#f0efe9}.timeline{position:relative;max-width:850px;margin:0 auto}.timeline:before{content:"";position:absolute;left:160px;top:8px;bottom:10px;width:1px;background:#d5d1c7}.timeline-item{display:grid;grid-template-columns:130px 1fr;gap:60px;padding:0 0 35px;position:relative}.timeline-item:before{content:"";position:absolute;left:155px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--accent);border:4px solid #f0efe9}.date{text-align:right;color:var(--muted);font-size:12px;padding-top:4px}.role-card{background:var(--paper);padding:23px 26px;border:1px solid #e9e6de;border-radius:6px;transition:.25s}.role-card:hover{transform:translateX(5px);box-shadow:var(--shadow)}.role-card h3{font:700 18px Manrope;margin:0 0 5px}.role{font-size:12px;color:var(--accent);font-weight:700}.role-card p{font-size:13px;color:var(--muted);line-height:1.7;margin:12px 0 0}.role-card .tag{font-size:10px;color:#777;background:#f1efe9;padding:6px 9px;border-radius:20px;display:inline-block;margin-top:13px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:var(--paper);border:1px solid var(--line);padding:27px;border-radius:6px;min-height:220px;transition:.25s}.feature:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.feature .num{font:700 12px Manrope;color:var(--accent)}.feature h3{font:700 20px Manrope;margin:35px 0 10px}.feature p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:50px}.skill-list{display:flex;flex-wrap:wrap;gap:10px;align-content:start}.skill{padding:12px 15px;border:1px solid var(--line);border-radius:4px;font-size:13px;background:var(--paper)}.language-list{display:grid;gap:17px}.language{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:13px;font-size:14px}.language span:last-child{color:var(--muted);font-size:12px}
+.contact{background:var(--dark);color:white;padding:75px 0}.contact .kicker{color:#e6b89b}.contact h2{font:800 clamp(38px,6vw,65px)/1.1 Manrope;letter-spacing:-3px;max-width:700px;margin:16px 0}.contact p{color:#c7d2cc;max-width:520px;line-height:1.8;font-size:14px}.contact-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.contact .btn{border-color:#d8e0db;color:white}.contact .btn.primary{background:#e6c4aa;color:#263b3b;border-color:#e6c4aa}
+footer{padding:23px 0;display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.top{position:fixed;bottom:23px;right:23px;width:42px;height:42px;border:0;border-radius:50%;background:var(--accent);color:white;cursor:pointer;opacity:0;pointer-events:none;transition:.2s}.top.show{opacity:1;pointer-events:auto}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:35px;padding:65px 0}.hero-card{min-height:260px}.about-grid{grid-template-columns:1fr;gap:22px}.cards{grid-template-columns:1fr 1fr}.timeline:before{left:12px}.timeline-item{grid-template-columns:1fr;gap:10px;padding-left:40px}.timeline-item:before{left:7px}.date{text-align:left}.skills{grid-template-columns:1fr;gap:35px}.section-head{display:block}.section-note{margin-top:14px}.navlinks{gap:14px}.navlinks a:not(.nav-cta){display:none}}
+@media(max-width:520px){.wrap{width:min(100% - 30px,1120px)}h1{letter-spacing:-3px}.stats{gap:10px}.stat{padding:0 10px}.stat strong{font-size:24px}.stat span{font-size:10px}.cards{grid-template-columns:1fr}section{padding:70px 0}footer{gap:12px;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="#home">SHREYA<span>.</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#experience">Journey</a><a href="#work">Focus</a><a href="#contact" class="nav-cta">Let's connect ↗</a></div>
+</nav>
+<main id="home">
+  <header class="hero">
+    <div class="reveal">
+      <div class="eyebrow">Founder · Community builder · Curious mind</div>
+      <h1>Hi, I'm<br><em>Shreya</em> Agrawal.</h1>
+      <p class="hero-copy">I enjoy bringing people together, turning ideas into experiences, and exploring what becomes possible when curious people collaborate.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="https://www.linkedin.com/in/shreya-agrawal-414b90411/" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a>
+        <a class="btn secondary" href="mailto:shreyaagrawal99.1@gmail.com">Email me ↗</a>
+      </div>
+    </div>
+    <aside class="hero-card reveal">
+      <div class="monogram">SA.</div>
+      <div class="card-bottom"><small>Currently exploring</small><h3>Ideas into action.</h3><p>Building Peerly · Hosting conversations · Creating spaces for people to connect.</p></div>
+    </aside>
+  </header>
+  <div class="stats reveal">
+    <div class="stat"><strong>500+</strong><span>LinkedIn connections</span></div>
+    <div class="stat"><strong>05+</strong><span>Leadership experiences</span></div>
+    <div class="stat"><strong>03</strong><span>Languages</span></div>
+  </div>
+</main>
+<section id="about">
+  <div class="section-head reveal"><div><div class="kicker">A little about me</div><h2>Curiosity first.<br>People always.</h2></div><p class="section-note">I believe the best opportunities often begin with a simple conversation and the courage to try something new.</p></div>
+  <div class="about-grid">
+    <div class="about-quote reveal">“If you have an idea, let's talk. <span>We can build something together.</span>”</div>
+    <div class="about-text reveal">
+      <p>I'm Shreya Agrawal, a founder who genuinely enjoys exploring new things. My current focus includes building Peerly, mentoring Class 10 students, and creating opportunities for people to meet, share ideas and learn from one another.</p>
+      <p>I'm also open to organising events, competitions and creative collaborations. If you have a story to share, an idea to test, or simply want to connect, I'd love to hear from you.</p>
+      <div class="pill-row"><span class="pill">Community building</span><span class="pill">Event organising</span><span class="pill">Project management</span><span class="pill">Content strategy</span><span class="pill">Mentoring</span></div>
+    </div>
+  </div>
+</section>
+<section class="experience" id="experience">
+  <div class="section-head reveal"><div><div class="kicker">The journey so far</div><h2>Experience timeline.</h2></div><p class="section-note">A snapshot of the roles, teams and initiatives that have shaped my journey.</p></div>
+  <div class="timeline">
+    <div class="timeline-item reveal"><div class="date">Nov 2026 — Present</div><div class="role-card"><h3>Peerly</h3><div class="role">Founder</div><p>Building Peerly and exploring ways to create meaningful peer connections.</p><span class="tag">Entrepreneurship</span></div></div>
+    <div class="timeline-item reveal"><div class="date">Nov 2026 — Present</div><div class="role-card"><h3>The Women's Assembly</h3><div class="role">Founder & Host</div><p>Hosting a girls-only meetup and creating a space for conversation and connection.</p><span class="tag">Community & Events</span></div></div>
+    <div class="timeline-item reveal"><div class="date">Nov 2026 — Present</div><div class="role-card"><h3>Growency</h3><div class="role">Hype Lead</div><p>Contributing to outreach, energy and visibility for the initiative.</p><span class="tag">Outreach</span></div></div>
+    <div class="timeline-item reveal"><div class="date">Nov 2026</div><div class="role-card"><h3>FindurTribe</h3><div class="role">Event Manager</div><p>Worked on event coordination and bringing people together.</p><span class="tag">Event Management</span></div></div>
+    <div class="timeline-item reveal"><div class="date">Nov 2026</div><div class="role-card"><h3>NEXORA CoSec</h3><div class="role">Content Writer</div><p>Contributed writing support and content development.</p><span class="tag">Writing</span></div></div>
+    <div class="timeline-item reveal"><div class="date">Aug — Nov 2026</div><div class="role-card"><h3>ANOVAS</h3><div class="role">Content Strategist</div><p>Worked on content strategy and communication.</p><span class="tag">Content Strategy</span></div></div>
+    <div class="timeline-item reveal"><div class="date">Aug — Nov 2026</div><div class="role-card"><h3>Reshvah Initiative</h3><div class="role">Managing Director</div><p>Held a leadership role supporting the initiative's work.</p><span class="tag">Leadership</span></div></div>
+    <div class="timeline-item reveal"><div class="date">Jul — Nov 2026</div><div class="role-card"><h3>NoeraX</h3><div class="role">Content Manager</div><p>Contributed to content planning and management.</p><span class="tag">Content</span></div></div>
+    <div class="timeline-item reveal"><div class="date">Aug — Nov 2026</div><div class="role-card"><h3>Independent</h3><div class="role">Researcher</div><p>Explored research work and developed an interest in learning through inquiry.</p><span class="tag">Research</span></div></div>
+  </div>
+</section>
+<section id="work">
+  <div class="section-head reveal"><div><div class="kicker">What I enjoy doing</div><h2>Ideas, people & projects.</h2></div><p class="section-note">A few themes that connect the work I take on.</p></div>
+  <div class="cards">
+    <article class="feature reveal"><div class="num">01 / BUILD</div><h3>Starting initiatives</h3><p>Taking an idea from a conversation to a real project, and learning along the way.</p></article>
+    <article class="feature reveal"><div class="num">02 / CONNECT</div><h3>Bringing people together</h3><p>Creating meetups, events and welcoming spaces where people can share perspectives.</p></article>
+    <article class="feature reveal"><div class="num">03 / COMMUNICATE</div><h3>Stories & content</h3><p>Using writing and content to make ideas easier to understand and remember.</p></article>
+  </div>
+</section>
+<section>
+  <div class="section-head reveal"><div><div class="kicker">A few more details</div><h2>Skills & languages.</h2></div></div>
+  <div class="skills">
+    <div class="reveal"><h3 style="font:700 18px Manrope;margin:0 0 20px">Top skills</h3><div class="skill-list"><span class="skill">Project Management</span><span class="skill">ChatGPT</span><span class="skill">Anchors</span><span class="skill">Content Writing</span><span class="skill">Event Management</span><span class="skill">Community Building</span></div></div>
+    <div class="reveal"><h3 style="font:700 18px Manrope;margin:0 0 20px">Languages</h3><div class="language-list"><div class="language"><span>Hindi</span><span>Full Professional</span></div><div class="language"><span>English</span><span>Full Professional</span></div><div class="language"><span>German</span><span>Elementary</span></div></div></div>
+  </div>
+  <div class="reveal" style="margin-top:42px;color:var(--muted);font-size:12px;line-height:1.8">Education · Shri Shankaracharya Vidyalaya · Commerce (2026)<br>Highlights · INTACH Quiz · Debate Competition · Science — Highest Score · Class 9 Certificate</div>
+</section>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="kicker">Have an idea? Let's talk.</div>
+    <h2>Good things start with a conversation.</h2>
+    <p>Whether it's a collaboration, an event, an interesting opportunity or just a story you'd like to share — feel free to reach out.</p>
+    <div class="contact-links">
+      <a class="btn primary" href="mailto:shreyaagrawal99.1@gmail.com">Send me an email ↗</a>
+      <a class="btn" href="https://www.linkedin.com/in/shreya-agrawal-414b90411/" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+<footer class="wrap"><span>© <span id="year"></span> Shreya Agrawal</span><span>Made with curiosity.</span></footer>
+<button class="top" id="top" aria-label="Back to top">↑</button>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const topBtn=document.getElementById('top');
+window.addEventListener('scroll',()=>topBtn.classList.toggle('show',window.scrollY>500));
+topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
